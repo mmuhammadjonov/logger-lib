@@ -1,0 +1,23 @@
+{
+  "name": "logger-lib",
+  "version": "1.0.0",
+  "description": "Library containing wrapping for logger transports",
+  "keywords": [
+    "logger"
+  ],
+  "homepage": "https://github.com/mmuhammadjonov/logger-lib#readme",
+  "bugs": {
+    "url": "https://github.com/mmuhammadjonov/logger-lib/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/mmuhammadjonov/logger-lib.git"
+  },
+  "license": "ISC",
+  "author": "Mashxurbek Muhammadjonov",
+  "type": "commonjs",
+  "main": "./build/index.js",
+  "scripts": {
+    "test": "echo \"No test\""
+  }
+}
